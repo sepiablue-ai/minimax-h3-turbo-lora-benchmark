@@ -38,6 +38,9 @@ MiniMax-H3 の Image-to-Video (I2V) ワークフローにおける各種 **Turbo
 
 ---
 
-## 🔗 関連記事・動画
-- **note解説記事**: (記事のURLをここに記載)
-- **X (旧Twitter) 比較動画ポスト**: (Xの投稿URLをここに記載)
+## 🔗 比較動画デモ (X / 旧Twitter)
+
+- 🎥 **Pattern 1 (立ち上がり・歩行・表情動作)**: [Xポストを見る](https://x.com/sep_is_heim/status/2087769224915849382)
+- 🎥 **Pattern 2 (剣を振るアクション動作)**: [Xポストを見る](https://x.com/sep_is_heim/status/2087769557096403085)
+- 🎥 **Pattern 3 (英語歌唱・ギター演奏)**: [Xポストを見る](https://x.com/sep_is_heim/status/2087770064300937602)
+

@@ -33,3 +33,10 @@
 ## 保存場所
 
 `./202608_larry_vs_lightx2v`
+
+## 🎥 比較動画 (Xポスト)
+
+- **Pattern 1 (立ち上がり・歩行・表情動作)**: [Xポストを見る](https://x.com/sep_is_heim/status/2087769224915849382)
+- **Pattern 2 (剣を振るアクション動作)**: [Xポストを見る](https://x.com/sep_is_heim/status/2087769557096403085)
+- **Pattern 3 (英語歌唱・ギター演奏)**: [Xポストを見る](https://x.com/sep_is_heim/status/2087770064300937602)
+
