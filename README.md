@@ -2,6 +2,8 @@
 
 MiniMax-H3 の Image-to-Video (I2V) ワークフローにおける各種 **Turbo LoRA**（Larry/drbaph版、LightX2V版など）の生成速度・VRAM/RAM使用量・品質の比較検証結果および、ComfyUIでそのまま読み込んで再現できるワークフローJSONを格納するリポジトリです。
 
+> 作者：かみもと（Kamimoto）｜検証結果の速報は **[X（@sep_is_heim）](https://x.com/sep_is_heim)**、解説記事は **[note](https://note.com/sepiablue)**（[記事INDEX](https://note.com/sepiablue/n/n8e612c619a3e)）で公開しています。
+
 ---
 
 ## 📋 検証アーカイブ（目次）
@@ -44,3 +46,17 @@ MiniMax-H3 の Image-to-Video (I2V) ワークフローにおける各種 **Turbo
 - 🎥 **Pattern 2 (剣を振るアクション動作)**: [Xポストを見る](https://x.com/sep_is_heim/status/2087769557096403085)
 - 🎥 **Pattern 3 (英語歌唱・ギター演奏)**: [Xポストを見る](https://x.com/sep_is_heim/status/2087770064300937602)
 
+## 作者・関連リポジトリ
+
+かみもと（Kamimoto）です。RTX 4070 12GBで、MiniMax H3とComfyUIの高速化・省VRAM化を実測しながら公開しています。
+
+- X：[@sep_is_heim](https://x.com/sep_is_heim) — step数・秒数・短縮率などの検証速報
+- note：[かみもと｜ローカルAI生成](https://note.com/sepiablue) — 導入方法と実測の解説記事（[記事INDEX](https://note.com/sepiablue/n/n8e612c619a3e)）
+- [さやかベンチマーク](https://sayakabenchmark.pages.dev/) — H3ワークフローの速度・画質比較
+
+| リポジトリ | 内容 |
+|---|---|
+| [ComfyUI-H3-X2-Stream](https://github.com/sepiablue-ai/ComfyUI-H3-X2-Stream) | X2 VAEのINT8化と非同期NVENC保存。1088×1920の音声付き5秒動画を約60秒で生成 |
+| [ComfyUI-H3-LBH-X2-Stream](https://github.com/sepiablue-ai/ComfyUI-H3-LBH-X2-Stream) | 低解像度3step＋高解像度1step。14秒動画で約25%短縮 |
+| [ComfyUI-H3-AudioFirst-X2-Stream](https://github.com/sepiablue-ai/ComfyUI-H3-AudioFirst-X2-Stream) | 音声を先に作って固定し、金属的な響きを抑える2パス生成 |
+| [ComfyUI-MiniMax-H3-W4A4-VSA](https://github.com/sepiablue-ai/ComfyUI-MiniMax-H3-W4A4-VSA) | Ref2VAの高速化（FC1 W4A4、Streaming VSA） |
